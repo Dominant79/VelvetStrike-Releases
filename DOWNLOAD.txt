@@ -1,13 +1,16 @@
 VELVET STRIKE — OFFICIAL WINDOWS RELEASES
 
-Current preview: v0.1.0-rc3
+Current preview: v0.1.0-rc4
 
 This release supports solo play and verified four-player LAN squad sessions.
 Internet-wide Epic Online Services squads are not enabled in this preview.
+
+RC4 adds authoritative team-wipe detection, a run-complete results screen,
+automatic squad return to the menu, clamped health, and a clean single-layer HUD.
 
 The repository contains release information only. Downloadable builds are
 attached to GitHub Releases; Unreal Engine source and raw licensed assets are
 kept private. Third-party notices are included inside every game package.
 
 Windows ZIP SHA-256:
-BF5C84216881AE568321FFC26413CBC15515F531E55F32F476ED685A951AFD39
+BDDE8EFF2D50CFA638152785F6C5B583C96B2A5E5275FD7ED5C898436D1A5463
